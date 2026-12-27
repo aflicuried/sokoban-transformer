@@ -1,0 +1,72 @@
+{
+  "complete": [
+    {
+      "name": "medium/train/000.txt:479",
+      "steps": 1529,
+      "status": "EOS",
+      "moves": "UDRUURULUUULD",
+      "encoder_scalars": 700,
+      "decoder_scalars": 45870
+    },
+    {
+      "name": "medium/train/000.txt:186",
+      "steps": 1954,
+      "status": "EOS",
+      "moves": "DLLUUUUUURDRRLLLDDDDDRRULDLUUU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 58620
+    },
+    {
+      "name": "medium/train/000.txt:654",
+      "steps": 2238,
+      "status": "EOS",
+      "moves": "DLLULLLDDDDDDDRUUUDDRRULDLLUUUUUURRRDRRUL",
+      "encoder_scalars": 700,
+      "decoder_scalars": 67140
+    },
+    {
+      "name": "medium/train/000.txt:971",
+      "steps": 2490,
+      "status": "EOS",
+      "moves": "DLDLLURUDDRRUULDLLURLUURDDDRRULDLU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 74700
+    }
+  ],
+  "spot": [
+    {
+      "name": "unfiltered/train/000.txt:0",
+      "total": 42298,
+      "dense_at": [
+        100,
+        101,
+        10574,
+        21149,
+        31723,
+        42221,
+        42222,
+        42260,
+        42297,
+        42298
+      ],
+      "all_equal": true
+    },
+    {
+      "name": "unfiltered/train/000.txt:1",
+      "total": 537842,
+      "dense_at": [
+        100,
+        101,
+        134460,
+        268921,
+        403381,
+        537743,
+        537744,
+        537793,
+        537841,
+        537842
+      ],
+      "all_equal": true
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "exact": true,
+  "traces": [
+    {
+      "name": "done",
+      "steps": 100,
+      "status": "EOS",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 3000
+    },
+    {
+      "name": "one",
+      "steps": 107,
+      "status": "EOS",
+      "moves": "R",
+      "encoder_scalars": 700,
+      "decoder_scalars": 3210
+    },
+    {
+      "name": "blocked",
+      "steps": 104,
+      "status": "FAIL",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 3120
+    },
+    {
+      "name": "walk",
+      "steps": 123,
+      "status": "EOS",
+      "moves": "URR",
+      "encoder_scalars": 700,
+      "decoder_scalars": 3690
+    },
+    {
+      "name": "switch",
+      "steps": 228,
+      "status": "EOS",
+      "moves": "UDRRU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 6840
+    },
+    {
+      "name": "vertical",
+      "steps": 117,
+      "status": "EOS",
+      "moves": "RR",
+      "encoder_scalars": 700,
+      "decoder_scalars": 3510
+    },
+    {
+      "name": "corridor",
+      "steps": 1120,
+      "status": "EOS",
+      "moves": "RRDLLRRRU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 33600
+    },
+    {
+      "name": "unfiltered/train/000.txt:0",
+      "steps": 1536,
+      "status": "LIMIT",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 46080
+    },
+    {
+      "name": "unfiltered/train/000.txt:24",
+      "steps": 677,
+      "status": "EOS",
+      "moves": "RULUUUDRUDD",
+      "encoder_scalars": 700,
+      "decoder_scalars": 20310
+    },
+    {
+      "name": "unfiltered/train/000.txt:35",
+      "steps": 608,
+      "status": "EOS",
+      "moves": "UUUDDDRRRLULU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 18240
+    },
+    {
+      "name": "unfiltered/train/000.txt:44",
+      "steps": 622,
+      "status": "EOS",
+      "moves": "UUDDRRRLULUU",
+      "encoder_scalars": 700,
+      "decoder_scalars": 18660
+    },
+    {
+      "name": "unfiltered/train/000.txt:120",
+      "steps": 1021,
+      "status": "EOS",
+      "moves": "RDDLLLLLLUUDLUDRDRRRRRRUULD",
+      "encoder_scalars": 700,
+      "decoder_scalars": 30630
+    },
+    {
+      "name": "unfiltered/train/000.txt:180",
+      "steps": 982,
+      "status": "EOS",
+      "moves": "RLLLRUURDRDLL",
+      "encoder_scalars": 700,
+      "decoder_scalars": 29460
+    },
+    {
+      "name": "medium/train/000.txt:0",
+      "steps": 1536,
+      "status": "LIMIT",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 46080
+    },
+    {
+      "name": "medium/train/000.txt:1",
+      "steps": 1536,
+      "status": "LIMIT",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 46080
+    },
+    {
+      "name": "medium/train/000.txt:2",
+      "steps": 1536,
+      "status": "LIMIT",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 46080
+    },
+    {
+      "name": "medium/train/000.txt:3",
+      "steps": 1536,
+      "status": "LIMIT",
+      "moves": "",
+      "encoder_scalars": 700,
+      "decoder_scalars": 46080
+    }
+  ],
+  "total_steps": 13489
+}

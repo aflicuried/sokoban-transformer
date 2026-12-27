@@ -1,0 +1,45 @@
+{
+  "split": "dev-m",
+  "started": "2026-12-27T21:08:47.174+00:00",
+  "finished": "2026-12-27T21:09:03.279+00:00",
+  "wall_seconds": 16.1057,
+  "workers": 4,
+  "data_oids": {
+    "medium/train/000.txt": "ef5a0909ae221ff39be81c9d7bad58a35e2d7f33"
+  },
+  "weights_sha256": "7de01ec2776132eca729e056545950eb0851755b58baa3fd67db258ddf1fb736",
+  "model_sha256": "3c076e24fd4c7171c050dd425a1d14e69389ec9a3dabf28c217cc9346386af90",
+  "compiled_sha256": "1cc8da11fea8ae138b50df1f29d1882d2adf932285598392d63e995998d9f786",
+  "predictions_sha256": "af6a524532f96fe31bb191e8d49845f3a60f913087c53ecb03c3a9d5383ec6bf",
+  "levels": 1000,
+  "solved": 1000,
+  "failures": [],
+  "decoder_steps": {
+    "min": 1529,
+    "median": 100280.5,
+    "mean": 272481.728,
+    "max": 7518112,
+    "total": 272481728
+  },
+  "moves": {
+    "min": 13,
+    "median": 48.0,
+    "mean": 50.279,
+    "max": 112,
+    "total": 50279
+  },
+  "pushes": {
+    "min": 5,
+    "median": 16.0,
+    "mean": 16.7,
+    "max": 43,
+    "total": 16700
+  },
+  "indexed_rows": {
+    "min": 445,
+    "median": 25816.0,
+    "mean": 70633.052,
+    "max": 1885869,
+    "total": 70633052
+  }
+}
