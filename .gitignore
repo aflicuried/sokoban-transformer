@@ -1,0 +1,7 @@
+levels/
+.venv/
+__pycache__/
+*.pyc
+build/
+runs/
+.DS_Store
