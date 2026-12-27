@@ -17,8 +17,8 @@ solved levels divided by the entire split. Report absolute counts.
 ## Data and order
 
 Use [DeepMind's Boxoban levels](https://github.com/google-deepmind/boxoban-levels)
-at commit 078011d8c86ad423bfb2e1005012393b4c3c24409. Check Git object IDs
-before each evaluation. Do not publish the input levels here.
+at commit 78011d8c86ad423bfb2e1005012393b4c3c24409. See the [revision erratum](RUNLOG.md#revision-erratum).
+Check Git object IDs before each evaluation. Do not publish the input levels here.
 
 1. Develop only on handmade boards and the 000.txt files of unfiltered/train
    and medium/train. No training, weight fitting or search over parameters.

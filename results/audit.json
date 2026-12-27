@@ -1,0 +1,130 @@
+{
+  "splits": {
+    "dev-u": {
+      "levels": 1000,
+      "distinct": 1000,
+      "distinct_dihedral": 1000,
+      "end_labels": {
+        "EOS": 1000
+      },
+      "steps_above_one_million": 117,
+      "max_steps_case": "unfiltered/train/000.txt:379",
+      "max_steps_case_moves": 36,
+      "longest_case": "unfiltered/train/000.txt:96",
+      "steps": {
+        "p90": 1149712,
+        "p95": 1935759,
+        "p99": 3279345
+      },
+      "moves": {
+        "p90": 48,
+        "p95": 55,
+        "p99": 73
+      },
+      "pushes": {
+        "p90": 19,
+        "p95": 22,
+        "p99": 26
+      }
+    },
+    "dev-m": {
+      "levels": 1000,
+      "distinct": 1000,
+      "distinct_dihedral": 1000,
+      "end_labels": {
+        "EOS": 1000
+      },
+      "steps_above_one_million": 62,
+      "max_steps_case": "medium/train/000.txt:155",
+      "max_steps_case_moves": 76,
+      "longest_case": "medium/train/000.txt:932",
+      "steps": {
+        "p90": 724620,
+        "p95": 1118722,
+        "p99": 2164467
+      },
+      "moves": {
+        "p90": 70,
+        "p95": 78,
+        "p99": 99
+      },
+      "pushes": {
+        "p90": 24,
+        "p95": 27,
+        "p99": 34
+      }
+    },
+    "test": {
+      "levels": 1000,
+      "distinct": 1000,
+      "distinct_dihedral": 1000,
+      "end_labels": {
+        "EOS": 1000
+      },
+      "steps_above_one_million": 109,
+      "max_steps_case": "unfiltered/test/000.txt:46",
+      "max_steps_case_moves": 33,
+      "longest_case": "unfiltered/test/000.txt:698",
+      "steps": {
+        "p90": 1069255,
+        "p95": 1722033,
+        "p99": 4366569
+      },
+      "moves": {
+        "p90": 47,
+        "p95": 54,
+        "p99": 65
+      },
+      "pushes": {
+        "p90": 19,
+        "p95": 21,
+        "p99": 24
+      }
+    },
+    "hard": {
+      "levels": 3332,
+      "distinct": 3332,
+      "distinct_dihedral": 3332,
+      "end_labels": {
+        "EOS": 3332
+      },
+      "steps_above_one_million": 176,
+      "max_steps_case": "hard/001.txt:701",
+      "max_steps_case_moves": 69,
+      "longest_case": "hard/001.txt:379",
+      "steps": {
+        "p90": 599726,
+        "p95": 1032012,
+        "p99": 2207830
+      },
+      "moves": {
+        "p90": 80,
+        "p95": 88,
+        "p99": 107
+      },
+      "pushes": {
+        "p90": 26,
+        "p95": 29,
+        "p99": 36
+      }
+    }
+  },
+  "exact_overlaps": {
+    "dev-u vs dev-m": 0,
+    "dev-u vs test": 0,
+    "dev-u vs hard": 0,
+    "dev-m vs test": 0,
+    "dev-m vs hard": 0,
+    "test vs hard": 0
+  },
+  "dihedral_overlaps": {
+    "dev-u vs dev-m": 0,
+    "dev-u vs test": 0,
+    "dev-u vs hard": 0,
+    "dev-m vs test": 0,
+    "dev-m vs hard": 0,
+    "test vs hard": 0
+  },
+  "same_weights_graph_and_generated_header": true,
+  "quantile_rule": "nearest rank, ceil(p*N), one-based"
+}
