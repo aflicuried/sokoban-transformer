@@ -1,0 +1,22 @@
+[
+  {
+    "name": "unfiltered/train/000.txt:0",
+    "steps": 42298,
+    "status": "EOS",
+    "moves": "DDRRDLDDRDDLLURUUUULUURDDDDLUUDDRDDLUU",
+    "encoder_scalars": 700,
+    "decoder_scalars": 1268940,
+    "all_equal": true,
+    "seconds_including_comparison": 20.057
+  },
+  {
+    "name": "medium/train/000.txt:0",
+    "steps": 181938,
+    "status": "EOS",
+    "moves": "RRRRUULULULLDRRRDRUULLLDLUDRRRDRDDLUDLLURRUURUL",
+    "encoder_scalars": 700,
+    "decoder_scalars": 5458140,
+    "all_equal": true,
+    "seconds_including_comparison": 356.153
+  }
+]

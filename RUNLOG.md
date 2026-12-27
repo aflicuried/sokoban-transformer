@@ -58,6 +58,16 @@ Additional dense traces are diagnostic runs on development files only.
 The model, compiler, indexed backend, original graders and predictions
 are unchanged.
 
+## Additional dense validation
+
+From 21:17:04 to 21:23:20 the two longer comparisons covered the
+first board of each development file. Each step used NumPy softmax over
+every preceding projected key, with a standard KV cache and no indexed
+lookup. All 224,236 hidden rows matched the indexed backend exactly,
+including the final move strings and EOS. The two checks took 20.057 s
+and 356.153 s including comparison. See
+[the log](results/equivalence_long.json). Neither run used a formal board.
+
 ## Revision erratum
 
 The original text in f26c97e accidentally prefixed the 40-character

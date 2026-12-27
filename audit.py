@@ -24,6 +24,20 @@ def quantiles(values):
     return {f"p{p}": values[math.ceil(p*len(values)/100)-1] for p in (90, 95, 99)}
 
 
+def compare_to_archive(folder, include_dev):
+    """A timing or machine difference must not hide a change in trajectory."""
+    for split in (list(FILES) if include_dev else ["test", "hard"]):
+        filename = split+".jsonl"
+        with (ROOT/"results"/filename).open() as a, (folder/filename).open() as b:
+            for n, (original, new) in enumerate(zip(a, b, strict=True), 1):
+                ref, trial = json.loads(original), json.loads(new)
+                ref.pop("seconds")
+                trial.pop("seconds")
+                if ref != trial:
+                    raise ValueError(f"{filename} line {n} differs from archive")
+        print(f"{split} matches all archived per-level fields except time (ignored)")
+
+
 def inspect(folder, include_dev):
     splits = list(FILES) if include_dev else ["test", "hard"]
     grids, canonical, info, hashes = {}, {}, {}, set()
@@ -70,9 +84,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=ROOT/"results", help="Directory to read")
     parser.add_argument("--include-dev", action="store_true")
+    parser.add_argument("--match-archive", action="store_true",
+                        help="Compare all per-level fields other than seconds to the original runs")
     parser.add_argument("--save", type=Path, help="Write an additional JSON summary")
     a = parser.parse_args()
     obj = inspect(a.out, a.include_dev)
+    if a.match_archive:
+        compare_to_archive(a.out, a.include_dev)
     text = json.dumps(obj, indent=2)
     print(text)
     if a.save:
