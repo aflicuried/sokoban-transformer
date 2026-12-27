@@ -1,0 +1,48 @@
+{
+  "split": "hard",
+  "started": "2026-12-27T21:11:19.337+00:00",
+  "finished": "2026-12-27T21:11:59.904+00:00",
+  "wall_seconds": 40.56,
+  "workers": 4,
+  "data_oids": {
+    "hard/000.txt": "3ed8e720b5b68b74866ef70ad40fda5fa1db64f6",
+    "hard/001.txt": "a2f4c9c0ca26b7b58862ddf00b774d2cfa8e1c18",
+    "hard/002.txt": "bfd3a77fa70ee2f611cdbaa16d32779b4a07b849",
+    "hard/003.txt": "62a875205c3b3c19b7348e3b4bae3e35c1766c2c"
+  },
+  "weights_sha256": "7de01ec2776132eca729e056545950eb0851755b58baa3fd67db258ddf1fb736",
+  "model_sha256": "3c076e24fd4c7171c050dd425a1d14e69389ec9a3dabf28c217cc9346386af90",
+  "compiled_sha256": "1cc8da11fea8ae138b50df1f29d1882d2adf932285598392d63e995998d9f786",
+  "predictions_sha256": "a83d6f9e9f0db96688c7bcd7736296ec7949da9cf4c95fcc2cba7f1b7cc9c0c2",
+  "levels": 3332,
+  "solved": 3332,
+  "failures": [],
+  "decoder_steps": {
+    "min": 1101,
+    "median": 106090.0,
+    "mean": 258024.57412965185,
+    "max": 9465361,
+    "total": 859737881
+  },
+  "moves": {
+    "min": 14,
+    "median": 55.0,
+    "mean": 56.864945978391354,
+    "max": 168,
+    "total": 189474
+  },
+  "pushes": {
+    "min": 4,
+    "median": 18.0,
+    "mean": 18.46278511404562,
+    "max": 54,
+    "total": 61518
+  },
+  "indexed_rows": {
+    "min": 233,
+    "median": 27458.0,
+    "mean": 66314.31692677071,
+    "max": 2449062,
+    "total": 220959304
+  }
+}
