@@ -1,0 +1,110 @@
+{
+  "alphabet": "# .$@*+",
+  "labels": [
+    "",
+    "U",
+    "D",
+    "L",
+    "R",
+    "EOS",
+    "FAIL"
+  ],
+  "repeats": 64,
+  "limit": 32000000,
+  "encoder": [
+    {
+      "op": "attention",
+      "name": "enc_00",
+      "bank": "self"
+    },
+    {
+      "op": "attention",
+      "name": "enc_01",
+      "bank": "self"
+    },
+    {
+      "op": "attention",
+      "name": "enc_02",
+      "bank": "self"
+    },
+    {
+      "op": "attention",
+      "name": "enc_03",
+      "bank": "self"
+    },
+    {
+      "op": "relu",
+      "name": "enc_04"
+    },
+    {
+      "op": "relu",
+      "name": "enc_05"
+    },
+    {
+      "op": "linear",
+      "name": "enc_06"
+    }
+  ],
+  "decoder": [
+    {
+      "op": "attention",
+      "name": "dec_00",
+      "bank": "past"
+    },
+    {
+      "op": "attention",
+      "name": "dec_01",
+      "bank": "input"
+    },
+    {
+      "op": "attention",
+      "name": "dec_02",
+      "bank": "input"
+    },
+    {
+      "op": "relu",
+      "name": "dec_03"
+    },
+    {
+      "op": "relu",
+      "name": "dec_04"
+    },
+    {
+      "op": "relu",
+      "name": "dec_05"
+    },
+    {
+      "op": "relu",
+      "name": "dec_06"
+    },
+    {
+      "op": "relu",
+      "name": "dec_07"
+    },
+    {
+      "op": "relu",
+      "name": "dec_08"
+    },
+    {
+      "op": "attention",
+      "name": "dec_09",
+      "bank": "past"
+    },
+    {
+      "op": "relu",
+      "name": "dec_10"
+    },
+    {
+      "op": "relu",
+      "name": "dec_11"
+    },
+    {
+      "op": "relu",
+      "name": "dec_12"
+    },
+    {
+      "op": "linear",
+      "name": "dec_13"
+    }
+  ]
+}
