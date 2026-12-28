@@ -1,5 +1,7 @@
 # Sokoban Transformer
 
+**简体中文** · [English](README.en.md)
+
 这个循环 Transformer 解出了 Boxoban 基准中 Unfiltered Test 和 Hard 的全部 **4,332 道 Sokoban（推箱子）题**。
 模型的 **38,651 个参数**由手写公式生成，无需训练。
 它直接读取 10 × 10 字符棋盘，输出完整的上下左右动作序列。
