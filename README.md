@@ -1,7 +1,8 @@
-# Boxoban Transformer
+# Sokoban Transformer
 
-**4,332 / 4,332** 道推箱子题全部通过。一个从零手写的循环 Transformer，
-**38,651 个参数，零训练**，直接从 10 × 10 字符棋盘输出完整的上下左右动作序列。
+这个循环 Transformer 解出了 Boxoban 基准中 Unfiltered Test 和 Hard 的全部 **4,332 道 Sokoban（推箱子）题**。
+模型的 **38,651 个参数**由手写公式生成，无需训练。
+它直接读取 10 × 10 字符棋盘，输出完整的上下左右动作序列。
 
 A hand-written recurrent Transformer solved all 1,000 Boxoban Unfiltered Test
 and 3,332 Hard levels with the same frozen weights. Every move is archived.
@@ -127,11 +128,11 @@ Hard 的典型解更长，模型在 Hard 上的典型迭代次数却更少。按
 
 | 阶段 | 本地 Git 提交 |
 | --- | --- |
-| 写下规则、文件校验值和预算 | [f26c97e](https://github.com/aflicuried/boxoban-transformer/commit/f26c97ec3b270dc57f129f37b07cba4b9487e902) |
-| 首次提交权重和 NumPy 实现 | [11a04e3](https://github.com/aflicuried/boxoban-transformer/commit/11a04e321eec86b061ff4589005236319f1a0b50) |
-| 冻结模型、后端及验分程序 | [d9d3bfa](https://github.com/aflicuried/boxoban-transformer/commit/d9d3bfa9b8048010d946641cc1c0e2bcb8e2ba35) |
-| 保存 Test 结果 | [215fead](https://github.com/aflicuried/boxoban-transformer/commit/215feaddb6e63fd1ff22dbcb38299f029a1bb920) |
-| 保存 Hard 结果 | [b191b59](https://github.com/aflicuried/boxoban-transformer/commit/b191b59954e0465a0502f038d8fd16309c8e303b) |
+| 写下规则、文件校验值和预算 | [f26c97e](https://github.com/aflicuried/sokoban-transformer/commit/f26c97ec3b270dc57f129f37b07cba4b9487e902) |
+| 首次提交权重和 NumPy 实现 | [11a04e3](https://github.com/aflicuried/sokoban-transformer/commit/11a04e321eec86b061ff4589005236319f1a0b50) |
+| 冻结模型、后端及验分程序 | [d9d3bfa](https://github.com/aflicuried/sokoban-transformer/commit/d9d3bfa9b8048010d946641cc1c0e2bcb8e2ba35) |
+| 保存 Test 结果 | [215fead](https://github.com/aflicuried/sokoban-transformer/commit/215feaddb6e63fd1ff22dbcb38299f029a1bb920) |
+| 保存 Hard 结果 | [b191b59](https://github.com/aflicuried/sokoban-transformer/commit/b191b59954e0465a0502f038d8fd16309c8e303b) |
 
 权重文件 SHA-256 为 `7de01ec2776132eca729e056545950eb0851755b58baa3fd67db258ddf1fb736`。
 时间线由本地日志和提交记录支持，评测结束后统一上传。原始协议中上游提交号的笔误见
